@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ensemble · Seven-day forecast</title>
+  <script type="module" crossorigin src="./assets/index-R1nvGrQr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CZDwd1I4.css">
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 36 32" aria-hidden="true">
+        <path d="M2 23Q10 4 18 14T34 9M2 29Q10 10 18 20T34 15M2 17Q10 -2 18 8T34 3"/>
+      </svg>Ensemble
+      <span>7-day forecast</span>
+      <div id="units" role="group" aria-label="Units">
+        <button aria-pressed="true">US</button><button aria-pressed="false">Metric</button>
+      </div>
+    </header>
+    <nav aria-label="Locations"></nav>
+    <div class="title"><h1></h1><div id="dates"></div><p role="status"></p></div>
+    <section hidden>
+      <div class="toolbar">
+        <div class="legend">
+          <span class="line">Median</span><span class="inner">25–75%</span><span class="outer">10–90%</span>
+        </div>
+        <div id="models" class="legend" hidden></div>
+        <label><input type="checkbox" role="switch">Model medians</label>
+      </div>
+      <div id="charts"></div>
+    </section>
+    <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> ·
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Equal-weight model percentiles</footer>
+  </main>
+</body>
+</html>

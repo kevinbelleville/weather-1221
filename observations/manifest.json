@@ -1,0 +1,262 @@
+{
+  "snapshot": "2026-12-22T23:05:30.337278Z",
+  "checked": "2026-12-22T23:05:30.337278Z",
+  "target": {
+    "name": "San Jose",
+    "latitude": 37.34,
+    "longitude": -121.89
+  },
+  "scenes": [
+    {
+      "id": "ABI-7e7e9a7e154ace3c54d4160f",
+      "sensor": "ABI",
+      "start": "2026-12-22T22:51:17.200000Z",
+      "end": "2026-12-22T22:53:54.500000Z",
+      "aligned": true
+    },
+    {
+      "id": "ABI-11f8d62b331dd13e0e8a8b34",
+      "sensor": "ABI",
+      "start": "2026-12-22T22:41:17.200000Z",
+      "end": "2026-12-22T22:43:55.100000Z",
+      "aligned": true
+    },
+    {
+      "id": "ABI-cde91ecb32f6506f4a38ec3a",
+      "sensor": "ABI",
+      "start": "2026-12-22T22:36:17.200000Z",
+      "end": "2026-12-22T22:38:55.100000Z",
+      "aligned": true
+    },
+    {
+      "id": "VIIRS-f4af70b7ddbd30d2468fc8b4",
+      "sensor": "VIIRS",
+      "start": "2026-12-22T10:28:12.400000Z",
+      "end": "2026-12-22T10:29:36.900000Z",
+      "aligned": true
+    },
+    {
+      "id": "ATMS-208e295a5021ff2e320639f6",
+      "sensor": "ATMS",
+      "start": "2026-12-22T10:28:37.600000Z",
+      "end": "2026-12-22T10:29:09.300000Z",
+      "aligned": true
+    },
+    {
+      "id": "ABI-8f5d9d61ca163bb7942cb27c",
+      "sensor": "ABI",
+      "start": "2026-12-22T10:26:17.100000Z",
+      "end": "2026-12-22T10:28:55Z",
+      "aligned": true
+    }
+  ],
+  "alignment": {
+    "version": 1,
+    "grid": {
+      "crs": "+proj=aeqd +lat_0=37.34 +lon_0=-121.89 +datum=WGS84 +units=m",
+      "shape": [
+        601,
+        601
+      ],
+      "spacing_m": 500,
+      "center_rc": [
+        300,
+        300
+      ],
+      "north_up": true
+    },
+    "file": "aligned-v1.npz",
+    "frames": [
+      {
+        "reference": "ABI-7e7e9a7e154ace3c54d4160f",
+        "time": "2026-12-22T22:52:35.850000Z",
+        "candidates": {}
+      },
+      {
+        "reference": "ABI-11f8d62b331dd13e0e8a8b34",
+        "time": "2026-12-22T22:42:36.150000Z",
+        "candidates": {}
+      },
+      {
+        "reference": "ABI-cde91ecb32f6506f4a38ec3a",
+        "time": "2026-12-22T22:37:36.150000Z",
+        "candidates": {}
+      },
+      {
+        "reference": "ABI-8f5d9d61ca163bb7942cb27c",
+        "time": "2026-12-22T10:27:36.050000Z",
+        "candidates": {
+          "VIIRS": {
+            "id": "VIIRS-f4af70b7ddbd30d2468fc8b4",
+            "start_delta_s": 36.35,
+            "midpoint_delta_s": 78.6
+          },
+          "ATMS": {
+            "id": "ATMS-208e295a5021ff2e320639f6",
+            "start_delta_s": 61.55,
+            "midpoint_delta_s": 77.4
+          }
+        }
+      }
+    ],
+    "window_seconds": {
+      "VIIRS": 300,
+      "ATMS": 600
+    },
+    "atms_beam_index": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "max_view_deg": 70,
+    "max_solar_deg_exclusive": 85,
+    "viirs_radius_m": 550,
+    "parallax": "surface reference; height unknown; displacement vectors only"
+  },
+  "status": {
+    "errors": []
+  },
+  "bytes": 9888821,
+  "synthesis": {
+    "recipe": "sj-v1",
+    "latest": "ABI-7e7e9a7e154ace3c54d4160f",
+    "stale": false,
+    "frames": {
+      "ABI-7e7e9a7e154ace3c54d4160f": {
+        "file": "analysis-5632d14faab9cae04639.npz",
+        "time": "2026-12-22T22:52:35.850000Z",
+        "auxiliary": {
+          "ACMC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACMC/2026/356/22/OR_ABI-L2-ACMC-M6_G18_s20263562251172_e20263562253545_c20263562254278.nc",
+            "size": 4168932,
+            "version": "3524e3d679a66ade0b95997fc67b7a81",
+            "modified": "2026-12-22T22:54:38.000Z",
+            "start": "2026-12-22T22:51:17.200000Z",
+            "end": "2026-12-22T22:53:54.500000Z"
+          },
+          "ACHAC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACHAC/2026/356/22/OR_ABI-L2-ACHAC-M6_G18_s20263562251172_e20263562253545_c20263562255187.nc",
+            "size": 331559,
+            "version": "fd38d76b1a2cc1a13e63a2f603ad41bb",
+            "modified": "2026-12-22T22:55:28.000Z",
+            "start": "2026-12-22T22:51:17.200000Z",
+            "end": "2026-12-22T22:53:54.500000Z"
+          }
+        },
+        "retry": false,
+        "classified_cells": 361123,
+        "mode": "GOES-18 only",
+        "viirs_pixels": 0,
+        "atms_context": false,
+        "conflict_pixels": 0,
+        "missing_pixels": 78
+      },
+      "ABI-11f8d62b331dd13e0e8a8b34": {
+        "file": "analysis-848687bbdfe465970a71.npz",
+        "time": "2026-12-22T22:42:36.150000Z",
+        "auxiliary": {
+          "ACMC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACMC/2026/356/22/OR_ABI-L2-ACMC-M6_G18_s20263562241172_e20263562243545_c20263562244272.nc",
+            "size": 4161566,
+            "version": "7f24a18671d25cd9d92e39f06413ad1c",
+            "modified": "2026-12-22T22:44:47.000Z",
+            "start": "2026-12-22T22:41:17.200000Z",
+            "end": "2026-12-22T22:43:54.500000Z"
+          },
+          "ACHAC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACHAC/2026/356/22/OR_ABI-L2-ACHAC-M6_G18_s20263562241172_e20263562243545_c20263562245222.nc",
+            "size": 331479,
+            "version": "8c30cf0736e229b66d16d7ccb24de7d8",
+            "modified": "2026-12-22T22:45:26.000Z",
+            "start": "2026-12-22T22:41:17.200000Z",
+            "end": "2026-12-22T22:43:54.500000Z"
+          }
+        },
+        "retry": false,
+        "classified_cells": 361123,
+        "mode": "GOES-18 only",
+        "viirs_pixels": 0,
+        "atms_context": false,
+        "conflict_pixels": 0,
+        "missing_pixels": 78
+      },
+      "ABI-cde91ecb32f6506f4a38ec3a": {
+        "file": "analysis-d5b49f0e6f4ce9629e70.npz",
+        "time": "2026-12-22T22:37:36.150000Z",
+        "auxiliary": {
+          "ACMC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACMC/2026/356/22/OR_ABI-L2-ACMC-M6_G18_s20263562236172_e20263562238545_c20263562239278.nc",
+            "size": 4155868,
+            "version": "757bb7118a737689d7e457932257ebde",
+            "modified": "2026-12-22T22:39:39.000Z",
+            "start": "2026-12-22T22:36:17.200000Z",
+            "end": "2026-12-22T22:38:54.500000Z"
+          },
+          "ACHAC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACHAC/2026/356/22/OR_ABI-L2-ACHAC-M6_G18_s20263562236172_e20263562238545_c20263562240209.nc",
+            "size": 331585,
+            "version": "338ca42579a0d57fa6168d96c469166d",
+            "modified": "2026-12-22T22:40:52.000Z",
+            "start": "2026-12-22T22:36:17.200000Z",
+            "end": "2026-12-22T22:38:54.500000Z"
+          }
+        },
+        "retry": false,
+        "classified_cells": 361123,
+        "mode": "GOES-18 only",
+        "viirs_pixels": 0,
+        "atms_context": false,
+        "conflict_pixels": 0,
+        "missing_pixels": 78
+      },
+      "ABI-8f5d9d61ca163bb7942cb27c": {
+        "file": "analysis-ddc66965f55d2cebf348.npz",
+        "time": "2026-12-22T10:27:36.050000Z",
+        "auxiliary": {
+          "ACMC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACMC/2026/356/10/OR_ABI-L2-ACMC-M6_G18_s20263561026171_e20263561028544_c20263561029264.nc",
+            "size": 3975286,
+            "version": "554488188671cdcc4b6d1fb1abd184c9",
+            "modified": "2026-12-22T10:29:43.000Z",
+            "start": "2026-12-22T10:26:17.100000Z",
+            "end": "2026-12-22T10:28:54.400000Z"
+          },
+          "ACHAC": {
+            "url": "https://noaa-goes18.s3.amazonaws.com/ABI-L2-ACHAC/2026/356/10/OR_ABI-L2-ACHAC-M6_G18_s20263561026171_e20263561028544_c20263561030297.nc",
+            "size": 339608,
+            "version": "cc7924388171efaeb56f8bf738b5fe18",
+            "modified": "2026-12-22T10:30:37.000Z",
+            "start": "2026-12-22T10:26:17.100000Z",
+            "end": "2026-12-22T10:28:54.400000Z"
+          }
+        },
+        "retry": false,
+        "classified_cells": 361123,
+        "mode": "GOES-18 + NOAA-20 VIIRS",
+        "viirs_pixels": 135792,
+        "atms_context": true,
+        "conflict_pixels": 13788,
+        "missing_pixels": 78
+      }
+    }
+  }
+}
